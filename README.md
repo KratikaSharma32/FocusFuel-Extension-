@@ -1,10 +1,19 @@
 # 🚀 FocusFuel – AI-Powered Productivity Tracker Chrome Extension
 
-<p align="center">
-  <img src="./extension/assets/bluecardbaord.png" width="180" alt="FocusFuel Logo">
-</p>
-
 > **FocusFuel** is a Chrome Extension built to help users stay productive by tracking website usage, blocking distracting websites during focus sessions, providing motivational reminders, and generating productivity reports through a MERN dashboard.
+>
+> # 📸 Screenshots
+> ### 🎯 Focus Mode
+
+<img width="800" alt="Focus Mode" src="https://github.com/user-attachments/assets/ae27b159-4b8a-4239-97f0-9b1c1ba22ad4" />
+
+---
+
+### 🚫 Website Blocking
+
+<img width="800" alt="Website Blocking" src="https://github.com/user-attachments/assets/8ff01be0-8c0e-4ec4-ae78-9a2a1c92dd97" />
+>
+
 
 ---
 
@@ -145,42 +154,6 @@ FocusFuel-Extension/
 ```
 
 ---
-
-# 📸 Screenshots
-
-## Focus Mode
-
-![Focus Mode](screenshots/focus-mode.png)
-
----
-
-## Block Screen
-
-![Blocked Page](screenshots/blocked-page.png)
-
----
-
-## Daily Motivation Popup
-
-![Daily Popup](screenshots/daily-popup.png)
-
----
-
-## Productivity Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
----
-
-# 🎥 Demo Video
-
-Watch the complete working demo here:
-
-📹 **Video Demonstration**
-
-https://github.com/user-attachments/assets/YOUR_VIDEO_LINK
-
-*(Replace this with your uploaded GitHub video link.)*
 
 ---
 
