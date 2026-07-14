@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Set Focus Session</title>
+ 
+
+  <style>
+  body {
+    padding: 10px;
+    width: 220px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #92c7ea;
+  }
+
+  input, button {
+    width: 90%;
+    margin: 5px 0;
+    padding: 5px;
+  }
+
+  label {
+    font-size: 0.8rem;
+    color: white;
+    display: block; /* makes sure label is on its own line */
+    margin-top: 8px;
+  }
+
+  h3 {
+    color: white;
+  }
+
+  #startBtn {
+    color: rgba(128, 128, 128, 0.895);
+  }
+
+  #stopBtn {
+    color: rgba(128, 128, 128, 0.895);
+  }
+
+  /* number input: grey text & grey border */
+  #durationInput {
+    color: grey;
+    background-color: white; /* keep background white so text is visible */
+    border: 1px solid grey;
+    border-radius: 4px;
+  }
+
+  /* text input: grey border & grey text */
+  #siteInput {
+    border: 1px solid grey;
+    border-radius: 4px;
+    background-color: white;
+    color: grey;
+  }
+
+  /* optional: keep border grey on focus */
+  #durationInput:focus, #siteInput:focus {
+    outline: none;
+    border-color: #999; /* slightly darker grey on focus */
+  }
+</style>
+
+</head>
+<body>
+  <h3 >Set Focus Mode</h3>
+
+  <label for="siteInput">Website to stick to:</label>
+  <input type="text" id="siteInput" placeholder="e.g. wikipedia.org" aria-label="Website to stick to" />
+
+  <label for="durationInput">Duration (minutes):</label>
+  <input type="number" id="durationInput" value="25" placeholder="Enter duration in minutes" aria-label="Focus duration in minutes" />
+<button id="startBtn">Start Focus</button>
+<button id="stopBtn">Stop Focus</button>
+
+  <script src="focus.js"></script>
+</body>
+</html>
